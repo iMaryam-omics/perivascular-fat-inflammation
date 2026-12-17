@@ -1,0 +1,11 @@
+{
+  "patients":5.0,
+  "genes_tested":18769.0,
+  "prior_df_d0":3.9418946971,
+  "fdr05":0.0,
+  "fdr10":26.0,
+  "fdr05_up":0.0,
+  "fdr05_down":0.0,
+  "up_1.5x_all5":1313.0,
+  "down_1.5x_all5":290.0
+}
